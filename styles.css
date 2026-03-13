@@ -1,0 +1,607 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Shadows+Into+Light&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  text-decoration: none;
+}
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+
+a:link,
+a:visited {
+  color: black;
+}
+
+/* Navbar */
+.navbar {
+  padding-right: 15px;
+  padding-left: 15px;
+  padding: 5px 20px;
+  box-shadow: 5px 0px 0px 0px rgba(0, 0, 0, 0.5);
+}
+.navbar {
+  background-color: #F9F7F2;
+}
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+.navbar li {
+  list-style: none;
+  display: inline-block;
+  margin-right: 15px;
+}
+.navbar h1 {
+  font-size: 40px;
+  padding-bottom: 20px;
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.cta-button {
+  background: #ff922b;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+
+
+/* Hero Section (Home page) */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #ff922b;
+  border-radius: 5px;
+}
+.hero {
+  height: 80vh;
+  background: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+  url("images/sunset-time-tropical-beach-sea-with-coconut-palm-tree.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.hero-text {
+  margin-top: 200px;
+}
+
+/* Info Card Section(Home page) */
+.info-section {
+  padding: 50px;
+  margin-top: 50px;
+}
+
+.info-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.info-card {
+  width: 450px; 
+  height: 550px; 
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  background: #fff;
+}
+.info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+  transition: 0.3s;
+}
+
+.card-image {
+  flex: 1; 
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.card-content {
+  flex: 0.7; 
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+}
+
+.card-content h3 {
+  margin: 0;
+}
+
+.card-content p {
+  margin: 0;
+}
+.card-content ul {
+  line-height: 30px;
+}
+.card-content a {
+  width: fit-content;
+  background: #ff922b;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+}
+.card-content a {
+  border: 2px solid #ff922b;
+}
+
+.card-content a:hover {
+  cursor: pointer;
+  background: transparent;
+  color: #ff922b;
+  transition: 0.2s;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #212529;
+  color: white;
+}
+
+
+
+
+
+
+
+/* ENTERTAINMENT PAGE */
+/* Site-Seeing and Activity Section */
+.site-seeing-section,
+.activity-section {
+  text-align: center;
+  padding-bottom: 100px;
+}
+
+/* Card Containers */
+.site-seeing-container,
+.activity-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Cards */
+.site-seeing-info,
+.activity-info {
+  width: 350px;
+  height: 450px;
+
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+
+}
+
+/* Card Images */
+.site-seeing-info img,
+.activity-info img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Card Title */
+.site-seeing-info h3,
+.activity-info h3 {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+/* Card text */
+.site-seeing-info p,
+.activity-info p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  padding: 5px 15px 5px 15px;
+}
+.site-seeing-info a,
+.activity-info a {
+  display: inline-block;
+  margin-top: 60px;
+  padding: 10px 18px;
+  width: 90%;
+
+  background-color: #ff922b;
+  border-radius: 6px;
+  font-weight: 600;
+  border: 2px solid #ff922b;
+}
+
+#book-city {
+  margin-top: 40px;
+}
+
+.site-seeing-info a:hover,
+.activity-info a:hover {
+  cursor: pointer;
+  background: transparent;
+  color: #ff922b;
+  transition: 0.2s;
+}
+
+/* Hover Effect */
+.site-seeing-info:hover,
+.activity-info:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Hero section */
+.hero2 {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero2 h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero2 button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #ff922b;
+  border-radius: 5px;
+}
+.hero2 {
+  height: 60vh;
+  background: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+  url("images/majestic-sunset-island-beach-tropical-summer-landscape-beautiful-natural-seaside-exotic-coast_663265-8253.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.hero-text {
+  margin-top: 200px;
+}
+#entertainment-section {
+  margin-top: 150px;
+}
+
+
+
+
+
+
+
+
+/* Accommodations Page */
+
+.hero3 {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero3 h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero3 button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #ff922b;
+  border-radius: 5px;
+}
+.hero3 {
+  height: 60vh;
+  background: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+  url("images/accommodation-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.accommodation-section {
+  text-align: center;
+  padding: 50px;
+  margin-top: 50px;
+}
+.accommodation-heading p {
+  margin-top: 15px;
+  margin-bottom: 50px;
+}
+.accommodation-title {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+/* Category block */
+.accommodation-info {
+  margin: 40px auto;
+  width: 80%;
+  width: 70%;
+  height: auto;
+  background-color: #e6e6e650;
+  border-radius: 15px;
+}
+.bg-color {
+  background-color: antiquewhite;
+  border-radius: 15px;
+}
+
+.accommodation-info p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Container for cards */
+.accommodation-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 20px;
+}
+
+/* Individual cards */
+.accommodation-cards {
+  position: relative;
+  width: 220px;
+  height: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+}
+.accommodation-cards:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.img-text {
+  position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    padding: 15px;
+    color: white;
+}
+.img-text h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.img-text p {
+  margin: 2px 0 0 0;
+  font-size: 13px;
+}
+
+/* Card images */
+.accommodation-cards img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+
+
+
+
+
+/* Transportation Page */
+
+/* Hero */
+.hero4 {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero4 h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero4 button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #ff922b;
+  border-radius: 5px;
+}
+.hero4 {
+  height: 60vh;
+  background: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+  url("images/sailboat-sea-evening-sunlight-beautiful-big-mountains-luxury-summer-adventure-active-vacation-mediterranean-sea-turkey.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* Transportation Content */
+.transportation-section {
+  margin-top: 100px;
+  gap: 50px;
+}
+.transportation-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px auto
+}
+.transportation-title {
+  padding: 20px;
+  line-height: 1.5;
+}
+.transportation-info1, 
+.transportation-info2 {
+  margin-bottom: 100px;
+  text-align: center;
+}
+.transportation-info1 {
+  border-radius: 10px;
+  padding-bottom: 20px;
+}
+
+.transportation-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 350px;
+  height: 450px;
+
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.transportation-cards img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.transportation-cards h3 {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+.transportation-cards p {
+  text-align: center; 
+  font-size: 15px;
+  margin-top: 5px;
+  line-height: 1.4;
+  padding: 5px 15px 5px 15px;
+}
+
+.transportation-cards a {
+  display: inline-block;
+  padding: 10px 18px;
+  width: 50%;
+
+  background-color: #ff922b;
+  text-align: center;
+
+  border-radius: 6px;
+  font-weight: 600;
+  border: 2px solid #ff922b;
+}
+.transportation-cards a:hover {
+  cursor: pointer;
+  background: transparent;
+  color: #ff922b;
+  transition: 0.2s;
+}
+
+
+
+
+
+/* FAQ PAGE */
+.faq-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  margin: 30px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.faq-cards {
+  width: 85%;
+  background-color: #f2f2f2;
+  border-radius: 10px;
+}
+.faq-cards h3 {
+  padding: 20px;
+  border-bottom: 1px solid rgb(200, 200, 200);
+  font-size: 25px;
+}
+.faq-cards p {
+  line-height: 1.6;
+  font-size: 18px;
+  padding: 20px;
+}
+.hero5 {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero5 h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero5 button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #ff922b;
+  border-radius: 5px;
+}
+.hero5 {
+  height: 60vh;
+  background: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+  url("images/stylish-young-writer-hat-shades-typing-keyborad-laptop.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
